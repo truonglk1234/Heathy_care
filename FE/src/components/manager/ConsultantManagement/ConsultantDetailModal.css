@@ -1,0 +1,113 @@
+/* Overlay mờ nền */
+.cddm-overlay {
+  position: fixed;
+  top: 0; 
+  left: 0; 
+  right: 0; 
+  bottom: 0;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+/* Hộp modal */
+.cddm-modal {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  width: 520px;
+  max-width: 95%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Header modal */
+.cddm-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  padding: 0 4px;
+}
+
+.cddm-header h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+/* Nút đóng (X) */
+.cddm-close-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: #6b7280;
+  padding: 6px;
+  border-radius: 50%;
+  transition: background 0.2s, color 0.2s;
+}
+
+.cddm-close-btn:hover {
+  background: #f3f4f6;
+  color: #111827;
+}
+
+/* Nội dung body */
+.cddm-body .cddm-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.cddm-body label {
+  font-weight: 600;
+  width: 40%;
+  color: #374151;
+  font-size: 14px;
+}
+
+.cddm-body span {
+  width: 60%;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #111827;
+  word-break: break-word;   /* Tự động xuống dòng với từ dài */
+  white-space: pre-wrap;    /* Giữ định dạng xuống dòng nếu có */
+}
+
+/* Trạng thái */
+.cddm-status {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+  display: inline-block;
+}
+
+.cddm-status.active {
+  background: #e6fff0;
+  color: #13ce66;
+}
+
+.cddm-status.inactive {
+  background: #ffeaea;
+  color: #e63946;
+}
+
+/* Scrollbar mượt */
+.cddm-modal::-webkit-scrollbar {
+  width: 6px;
+}
+.cddm-modal::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 8px;
+}
+.cddm-modal::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}

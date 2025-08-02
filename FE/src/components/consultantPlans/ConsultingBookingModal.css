@@ -1,0 +1,247 @@
+/* 1) Overlay phủ toàn màn hình */
+.cbm-modal-overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+/* 2) Hộp modal chính */
+.cbm-modal-content {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 14px;
+  width: 600px;
+  max-width: 95%;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  box-shadow: 0 8px 28px rgba(0,0,0,0.25);
+  scrollbar-width: thin;
+  scrollbar-color: #ccc transparent;
+}
+
+/* 3) Khu vực nội dung từng section */
+.cbm-modal-section {
+  margin-bottom: 1.2rem;
+}
+
+.cbm-modal-section h3 {
+  margin-bottom: 0.5rem;
+  color: #111827;
+  font-weight: 600;
+  font-size: 18px;
+}
+
+/* 4) Lưới lựa chọn ngày/giờ */
+.cbm-options-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  gap: 12px;
+  margin-bottom: 1rem;
+}
+
+.cbm-options-grid button {
+  padding: 10px;
+  border: 1px solid #ccc;
+  background: #f9fafb;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 15px;
+  font-weight: 500;
+  text-align: center;
+  color: #374151;
+}
+
+.cbm-options-grid button:hover {
+  background: #e0f2f1;
+  border-color: #10b981;
+}
+
+.cbm-options-grid button.cbm-selected {
+  background: #10b981;
+  color: #fff;
+  border: 1px solid #10b981;
+}
+
+.cbm-options-grid button:disabled {
+  background: #f0f0f0;
+  color: #999;
+  border: 1px solid #ddd;
+  cursor: not-allowed;
+}
+
+/* 5) Form thông tin liên hệ và dropdown */
+.cbm-form-group {
+      margin-top: 1rem;
+}
+
+.cbm-form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #374151;
+}
+
+.cbm-form-group input,
+.cbm-form-group textarea,
+.cbm-form-group select {
+  width: 100%;
+  padding: 9px 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+  background: #fff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cbm-form-group input:focus,
+.cbm-form-group textarea:focus,
+.cbm-form-group select:focus {
+  border-color: #10b981;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.2);
+}
+
+/* Dropdown option styling */
+.cbm-form-group select option {
+  padding: 8px;
+}
+
+/* 6) Nút tiếp theo */
+.cbm-next-btn {
+  background: #10b981;
+  color: #fff;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  float: right;
+  font-weight: 600;
+}
+
+.cbm-next-btn:disabled {
+  background: #bbb;
+  cursor: not-allowed;
+}
+
+/* 7) Xác nhận thông tin đặt */
+.cbm-confirm-box {
+  margin: 1rem 0;
+  padding: 1rem;
+  background: #f0fdf4;
+  border: 1px solid #d1fae5;
+  border-radius: 8px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.cbm-confirm-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 1rem;
+}
+
+.cbm-cancel-btn,
+.cbm-confirm-btn {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.cbm-cancel-btn {
+  background: #ddd;
+}
+
+.cbm-cancel-btn:hover {
+  background: #ccc;
+}
+
+.cbm-confirm-btn {
+  background: #10b981;
+  color: #fff;
+}
+
+.cbm-confirm-btn:hover {
+  background: #0e9f6e;
+}
+
+/* 8) Nút đóng modal */
+.cbm-close-btn {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: #333;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.cbm-close-btn:hover {
+  color: #10b981;
+}
+
+/* 9) Điều hướng tháng */
+.cbm-month-navigation {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.cbm-month-navigation button {
+  padding: 6px 12px;
+  background: #def3ee;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  color: #1f2937;
+  transition: background 0.2s ease;
+}
+
+.cbm-month-navigation button:hover {
+  background: #a7f3d0;
+}
+
+.cbm-month-navigation span {
+  font-size: 16px;
+  font-weight: bold;
+  color: #1f2937;
+}
+
+/* 10) Điều hướng ngày */
+.cbm-date-pagination {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.cbm-date-pagination button {
+  background: #e7f5f0;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #065f46;
+  transition: background 0.2s ease;
+}
+
+.cbm-date-pagination button:hover {
+  background: #b9fbc0;
+}

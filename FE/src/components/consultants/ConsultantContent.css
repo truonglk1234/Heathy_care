@@ -1,0 +1,166 @@
+/* === WRAPPER === */
+.csc-section {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.csc-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  justify-content: center;
+}
+
+.csc-card {
+  background: #ffffff;
+  border: 1px solid #e0f2f1;
+  border-radius: 16px;
+  padding: 24px;
+  width: calc(33.333% - 28px);
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+  position: relative;
+}
+
+.csc-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.csc-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.csc-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #17b887;
+}
+
+.csc-badge-gender {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+}
+
+.csc-badge-gender.male {
+  background: #e0f2f1;
+  color: #027373;
+}
+
+.csc-badge-gender.female {
+  background: #fce7f3;
+  color: #be185d;
+}
+
+.csc-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.csc-name {
+  font-size: 20px;
+  font-weight: 700;
+  color: #062f2d;
+}
+
+.csc-info {
+  font-size: 14px;
+  color: #475569;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.csc-card-footer {
+  display: flex;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.csc-btn {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: center;
+}
+
+.csc-btn-primary {
+  background-color: #17b887;
+  color: #fff;
+  border: none;
+}
+
+.csc-btn-primary:hover {
+  background-color: #11966f;
+}
+
+.csc-btn-outline {
+  background-color: transparent;
+  border: 2px solid #17b887;
+  color: #17b887;
+}
+
+.csc-btn-outline:hover {
+  background-color: #ecfdf5;
+  border-color: #11966f;
+  color: #11966f;
+}
+
+.csc-pagination {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 36px;
+}
+
+.csc-pagination button {
+  border: 1px solid #ccc;
+  background-color: #fff;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.csc-pagination button:hover {
+  background-color: #f0fdfa;
+}
+
+.csc-pagination button.active {
+  background-color: #17b887;
+  color: #fff;
+  border-color: #17b887;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .csc-card {
+    width: calc(50% - 28px);
+  }
+}
+
+@media (max-width: 600px) {
+  .csc-card {
+    width: 100%;
+  }
+}

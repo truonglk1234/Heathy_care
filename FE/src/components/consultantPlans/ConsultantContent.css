@@ -1,0 +1,142 @@
+/* ========== WRAPPER & GRID ========== */
+.cc-section {
+  max-width: 1450px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.cc-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding-bottom: 32px;
+}
+
+/* ========== CARD ========== */
+.consultant-card {
+  background: #fff;
+  border: 1px solid #d1f2e2;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transition: all 0.3s ease;
+  width: calc(33.333% - 24px);
+  min-width: 280px;
+}
+
+.consultant-icon-wrapper {
+  background: #e6f7f2;
+  width: 60px;
+  height: 60px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.consultant-icon {
+  color: #17b887;
+  width: 50%;
+  height: 50%;
+}
+
+.consultant1-content {
+  flex: 1;
+}
+
+.consultant-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.consultant-header h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #062f2d;
+}
+
+.consultant-description {
+  font-size: 15px;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.consultant-features {
+  padding-left: 18px;
+  color: #057e56;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.consultants-footer {
+  display: flex;
+  justify-content: space-between; /* ✅ chia đều */
+  align-items: center;
+}
+
+.consultant-price {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+.consultant-old-price {
+  text-decoration: line-through;
+  color: #888;
+  font-size: 14px;
+  margin-right: 8px;
+}
+
+.consultant-book-btn {
+  background: #1dbf73;
+  border: none;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+}
+
+.consultant-book-btn:hover {
+  background: #17b887;
+}
+
+/* ========== PAGINATION ========== */
+.cc-pagination {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.cc-page {
+  background: transparent;
+  border: 1px solid #e0e0e0;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #222;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.cc-page:hover {
+  background-color: #f0f0f0;
+}
+
+.cc-page.active {
+  background: #f0fdf9;
+  border-color: #1dbf73;
+  color: #1dbf73;
+}
+
+.cc-page.next {
+  font-weight: 600;
+}

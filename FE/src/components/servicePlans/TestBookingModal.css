@@ -1,0 +1,213 @@
+/* 1) Overlay phủ toàn màn hình */
+.bm-modal-overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+/* 2) Hộp modal chính */
+.bm-modal-content {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  width: 600px;
+  max-width: 95%;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+  scrollbar-width: thin;
+  scrollbar-color: #ccc transparent;
+}
+
+/* 3) Khu vực nội dung từng section */
+.bm-modal-section {
+  margin-bottom: 1rem;
+}
+
+/* 4) Lưới lựa chọn ngày/giờ */
+.bm-options-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+  margin-bottom: 1rem;
+}
+
+.bm-options-grid button {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  background: #f5f5f5;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 14px;
+  white-space: nowrap;
+  color: #333;
+}
+
+.bm-options-grid button:hover {
+  background: #e0f2f1;
+  border-color: #10b981;
+}
+
+.bm-options-grid button.bm-selected {
+  background: #10b981;
+  color: #fff;
+  border: 1px solid #10b981;
+}
+
+.bm-options-grid button:disabled {
+  background: #f0f0f0;
+  color: #999;
+  border: 1px solid #ddd;
+  cursor: not-allowed;
+}
+
+/* 5) Form thông tin liên hệ */
+.bm-form-group {
+  margin-bottom: 1rem;
+}
+
+.bm-form-group input,
+.bm-form-group textarea,
+.bm-form-group select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  background: #fff;
+}
+
+.bm-form-group input:focus,
+.bm-form-group textarea:focus,
+.bm-form-group select:focus {
+  border-color: #10b981;
+  outline: none;
+}
+
+/* 6) Nút tiếp theo */
+.bm-next-btn {
+  background: #10b981;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  float: right;
+}
+
+.bm-next-btn:disabled {
+  background: #bbb;
+  cursor: not-allowed;
+}
+
+/* 7) Xác nhận thông tin đặt */
+.bm-confirm-box {
+  margin: 1rem 0;
+  padding: 1rem;
+  background: #f0fdf4;
+  border: 1px solid #d1fae5;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.bm-confirm-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 1rem;
+}
+
+.bm-cancel-btn,
+.bm-confirm-btn {
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.bm-cancel-btn {
+  background: #ddd;
+}
+
+.bm-confirm-btn {
+  background: #10b981;
+  color: #fff;
+}
+
+/* 8) Nút đóng modal (góc trên) */
+.bm-close-btn {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: #333;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.bm-close-btn:hover {
+  color: #10b981;
+}
+
+/* 9) Điều hướng tháng */
+.bm-month-navigation {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.bm-month-navigation button {
+  padding: 6px 12px;
+  background: #def3ee;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  color: #1f2937;
+  transition: background 0.2s ease;
+}
+
+.bm-month-navigation button:hover {
+  background: #a7f3d0;
+}
+
+.bm-month-navigation span {
+  font-size: 16px;
+  font-weight: bold;
+  color: #1f2937;
+}
+
+/* 10) Điều hướng ngày */
+.bm-date-pagination {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.bm-date-pagination button {
+  background: #e7f5f0;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #065f46;
+  transition: background 0.2s ease;
+}
+
+.bm-date-pagination button:hover {
+  background: #b9fbc0;
+}

@@ -1,0 +1,355 @@
+/* =============================
+   1) WRAPPER & TITLE
+============================= */
+.tsc-wrapper {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.tsc-title {
+  font-size: 40px;
+  margin-bottom: 32px;
+  text-align: center;
+  color: #1f2937;
+}
+
+/* =============================
+   2) CALENDAR CONTAINER + SHADOW
+============================= */
+.tsc-calendar .react-calendar {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #ffffff;
+  padding: 24px;
+  font-family: inherit;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* =============================
+   3) NAVIGATION (HEADER) - GREEN
+============================= */
+.tsc-calendar .react-calendar__navigation {
+  background: #00986f;
+  border-radius: 12px;
+  padding: 20px 24px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.tsc-calendar .react-calendar__navigation__label {
+  flex: 1;
+  text-align: center;
+  font-size: 24px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.tsc-calendar .react-calendar__navigation button {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 24px;
+  background: transparent;
+  border: none;
+  transition: background 0.2s;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tsc-calendar .react-calendar__navigation button:hover,
+.tsc-calendar .react-calendar__navigation button:focus,
+.tsc-calendar .react-calendar__navigation button:active {
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  outline: none;
+}
+
+/* =============================
+   4) WEEKDAYS LABEL (CN - T7)
+============================= */
+.tsc-calendar .react-calendar__month-view__weekdays {
+  text-align: center;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 14px;
+  color: #374151;
+}
+
+.tsc-calendar .react-calendar__month-view__weekdays abbr {
+  text-decoration: none;
+  border: none;
+}
+
+/* =============================
+   5) TILES (MỖI Ô NGÀY)
+============================= */
+.tsc-calendar .react-calendar__tile {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  min-height: 100px;
+  padding: 12px 8px;
+  font-size: 18px;
+  text-align: center;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  box-sizing: border-box;
+  color: #111827;
+  transition: all 0.2s ease;
+  background: #fff;
+}
+
+.tsc-calendar .react-calendar__tile:hover {
+  background: #f0f9ff;
+  cursor: pointer;
+}
+
+.tsc-calendar .react-calendar__tile--now {
+  background: #34d399 !important;
+  border-radius: 8px;
+  color: #ffffff !important;
+  font-weight: 600;
+}
+
+.tsc-calendar .react-calendar__tile--active {
+  background: #10b981 !important;
+  border-radius: 8px;
+  color: #ffffff !important;
+  font-weight: 600;
+}
+
+/* =============================
+   6) LABEL TRONG TILE (EVENT)
+============================= */
+.tsc-calendar-label {
+  margin-top: 6px;
+  font-size: 12px;
+  background: #d1fae5;
+  color: #047857;
+  border-radius: 4px;
+  padding: 4px 8px;
+  line-height: 1.2;
+  max-width: 100%;
+  text-align: center;
+  word-break: break-word;
+  box-shadow: 0 0 0 1px #a7f3d0 inset;
+}
+
+/* =============================
+   7) BOOKINGS TABLE
+============================= */
+.tsc-bookings {
+  margin-top: 50px;
+}
+
+.tsc-bookings-title {
+  font-size: 22px;
+  margin-bottom: 16px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.tsc-bookings-empty {
+  font-size: 16px;
+  color: #6b7280;
+}
+
+.tsc-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 15px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.tsc-table th,
+.tsc-table td {
+  border-bottom: 1px solid #e5e7eb;
+  padding: 16px 22px;
+  text-align: left;
+}
+
+.tsc-table th {
+  background: #f9fafb;
+  font-weight: 600;
+  color: #374151;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.tsc-table tr:nth-child(even) {
+  background: #f9fafb;
+}
+
+.tsc-table tr:hover {
+  background: #f1f5f9;
+  transition: background 0.2s;
+}
+
+/* =============================
+   8) TRẠNG THÁI
+============================= */
+.tsc-status-label {
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 500;
+  display: inline-block;
+  text-transform: capitalize;
+}
+
+.tsc-status-received {
+  background-color: #e0f2fe;
+  color: #1d4ed8;
+}
+
+.tsc-status-processing {
+  background-color: #e0f7fa;
+  color: #006064;
+}
+
+.tsc-status-testing {
+  background-color: #ede9fe;
+  color: #5b21b6;
+}
+
+.tsc-status-complete,
+.tsc-status-resulted {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.tsc-status-cancelled {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+/* =============================
+   9) ACTION BUTTONS
+============================= */
+.tsc-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-start;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.tsc-view-btn,
+.tsc-result-btn,
+.tsc-cancel-btn {
+  min-width: 110px;
+  height: 36px;
+  font-size: 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+/* Nút Xem */
+.tsc-view-btn {
+  background-color: #f0f9ff;
+  color: #0369a1;
+  border: 1px solid #bae6fd;
+}
+.tsc-view-btn:hover {
+  background-color: #e0f2fe;
+  border-color: #7dd3fc;
+}
+
+/* Nút Xem kết quả */
+.tsc-result-btn {
+  background-color: #4caf50;
+  color: white;
+  border: 1px solid #43a047;
+}
+.tsc-result-btn:hover {
+  background-color: #388e3c;
+  border-color: #2e7d32;
+}
+
+/* =============================
+   10) ĐÁNH GIÁ & NHẬN XÉT
+============================= */
+.tsc-star {
+  font-size: 20px;
+  cursor: pointer;
+  user-select: none;
+  transition: color 0.2s ease;
+}
+
+.tsc-textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  resize: vertical;
+  font-family: inherit;
+  margin-top: 6px;
+}
+
+.tsc-submit-btn {
+  margin-top: 8px;
+  background-color: #10b981;
+  color: #ffffff;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 14px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s ease;
+}
+
+.tsc-submit-btn:hover {
+  background-color: #059669;
+}
+
+.tsc-submit-btn:disabled {
+  background-color: #d1d5db;
+  color: #6b7280;
+  cursor: not-allowed;
+}
+.tsc-result-btn {
+  margin-top: 6px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 4px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.tsc-result-btn:hover {
+  background-color: #388e3c;
+}
+.tsc-cancel-btn {
+  background-color: #e53935;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  margin-left: 5px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.tsc-cancel-btn:hover {
+  background-color: #c62828;
+}

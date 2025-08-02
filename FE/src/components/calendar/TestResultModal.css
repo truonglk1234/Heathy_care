@@ -1,0 +1,95 @@
+/* === Backdrop === */
+.trm-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  animation: trmFadeIn 0.2s ease;
+}
+
+/* === Modal Container === */
+.trm-modal {
+  background: #fff;
+  padding: 32px 28px;
+  border-radius: 16px;
+  width: 480px;
+  max-width: 95%;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+  animation: trmSlideDown 0.3s ease;
+}
+
+/* === Header === */
+.trm-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.trm-header h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1e88e5;
+  margin: 0;
+}
+
+.trm-icon {
+  font-size: 20px;
+  color: #1e88e5;
+}
+
+/* === Info Rows === */
+.trm-info {
+  margin-bottom: 24px;
+}
+
+.trm-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 12px 0;
+  font-size: 15px;
+}
+
+.trm-label {
+  font-weight: 600;
+  color: #374151;
+}
+
+.trm-value {
+  color: #111827;
+  text-align: right;
+}
+
+/* === Close Button === */
+.trm-close-btn {
+  display: block;
+  margin: 0 auto;
+  padding: 10px 24px;
+  background-color: #1e88e5;
+  color: #fff;
+  border: none;
+  border-radius: 9999px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.trm-close-btn:hover {
+  background-color: #1565c0;
+}
+
+/* === Animations === */
+@keyframes trmFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes trmSlideDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}

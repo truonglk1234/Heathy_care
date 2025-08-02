@@ -1,0 +1,10 @@
+package com.group1.project.swp_project.repository;
+
+import com.group1.project.swp_project.entity.ConsultationPayment;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.Optional;
+
+public interface ConsultationPaymentRepository extends JpaRepository<ConsultationPayment, Long> {
+    Optional<ConsultationPayment> findByTxnRef(String txnRef);
+}

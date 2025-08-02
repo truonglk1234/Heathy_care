@@ -1,0 +1,93 @@
+.why-section {
+  background: #fff;
+  padding: 60px 24px;
+}
+
+.why-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.badge {
+  display: inline-block;
+  background: #d1fae5;
+  color: #059669;
+  font-size: 13px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.why-header h2 {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.why-header p {
+  color: #4b5563;
+  font-size: 15px;
+  max-width: 600px;
+  margin: 0 auto 36px;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 48px;
+}
+
+.why-card {
+  background: #f0fdfa;
+  padding: 24px;
+  border-radius: 16px;
+  text-align: left;
+  border: 1px solid #d1fae5;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.why-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+  background: #ecfdf5;
+}
+
+.icon-box {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+  font-size: 22px;
+}
+
+.green { background: #d1fae5; color: #047857; }
+.teal { background: #ccfbf1; color: #0f766e; }
+.blue { background: #dbeafe; color: #2563eb; }
+.purple { background: #ede9fe; color: #7c3aed; }
+.rose { background: #ffe4e6; color: #be123c; }
+.cyan { background: #cffafe; color: #06b6d4; }
+
+.why-card h4 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #0f172a;
+}
+
+.why-card p {
+  font-size: 20px;
+  color: #4b5563;
+}
+
+/* ✅ Đã remove .why-cta & nút CTA */

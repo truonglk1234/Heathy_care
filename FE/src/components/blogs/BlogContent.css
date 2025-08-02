@@ -1,0 +1,181 @@
+/* === WRAPPER === */
+.blog-section {
+  max-width: 1450px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.blog-grid {  
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding-bottom: 32px;
+  justify-content: center;
+}
+
+/* === CARD === */
+.blog-card {
+  background: #fff;
+  border: 1px solid #d1f2e2;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+  width: calc(33.333% - 24px);
+  min-width: 280px;
+  min-height: 250px;
+}
+
+.blog-card.public:hover {
+  border-color: #10b981;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* === CONTENT === */
+.blog-card-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 30px; 
+}
+
+/* === HEADER === */
+.blog-card-header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.blog-card-header-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.blog-card-icon-wrapper {
+  background: #e6f7f2;
+  width: 60px;
+  height: 60px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.blog-card-icon {
+  color: #17b887;
+  width: 60%;
+  height: 60%;
+}
+
+/* === BADGE === */
+.blog-card-badge {
+  background-color: #e6f7f2;
+  color: #057e56;
+  padding: 4px 10px;
+  border-radius: 16px;
+  font-size: 13px;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.blog-card-badge.pending {
+  background-color: #fff9db;
+  color: #b98d00;
+}
+
+.blog-card-badge.published {
+  background-color: #e0f8ed;
+  color: #2b9b66;
+}
+
+.blog-card-badge.rejected {
+  background-color: #ffe5e5;
+  color: #cc1f1a;
+}
+
+/* === META === */
+.blog-card-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 14px;
+  color: #555;
+  margin: 0; /* xoá margin-bottom để ko bị dư gap */
+}
+
+.blog-card-meta-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 15px;
+}
+
+/* === FOOTER === */
+.blog-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 15px; /* chữ to hơn chút */
+  color: #555;
+}
+
+.blog-card-footer .blog-card-meta-item svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* === TITLE & EXCERPT === */
+.blog-card-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #062f2d;
+  margin: 0;
+  text-align: center;
+}
+
+.blog-card-excerpt {
+  font-size: 15px;
+  color: #333;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* === LINK === */
+.blog-card-link-wrapper {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+/* === PAGINATION === */
+.blog-pagination {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.blog-pagination button {
+  background: transparent;
+  border: 1px solid #e0e0e0;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #222;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.blog-pagination button:hover {
+  background-color: #f0f0f0;
+}
+
+.blog-pagination button.active {
+  background: #f0fdf9;
+  border-color: #1dbf73;
+  color: #1dbf73;
+}
